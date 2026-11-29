@@ -43,7 +43,7 @@
                     <span>Prediction</span>
                 </a>
 
-                <a href="#" class="nav-link">
+                <a href="about.html" class="nav-link">
                     <span class="nav-icon" aria-hidden="true">ⓘ</span>
                     <span>About Project</span>
                 </a>
@@ -230,6 +230,8 @@
 
     </div>
 
+    <!-- config.js must stay first so API_BASE_URL is defined before prediction.js runs -->
+    <script src="../JS/config.js" defer></script>
     <script src="../JS/sidebar.js" defer></script>
     <!-- Chart.js pinned to an exact version so a CDN update cannot break the charts -->
     <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.js" defer></script>
