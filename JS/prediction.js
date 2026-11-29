@@ -2,7 +2,7 @@
 // CRYSTALVOLT - PREDICTION PAGE (corrected)
 // =====================================
 
-const API_BASE_URL = "https://crystalvlt-api.onrender.com";
+const API_BASE_URL = "https://my-project-backend-rtw1.onrender.com";
 
 // Safely read material details from the Materials Input page
 function readStoredMaterial() {
