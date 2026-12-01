@@ -1,5 +1,9 @@
 
+// <<<<<<< HEAD
 import * as THREE from "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js";
+// =======
+import * as THREE from "http://127.0.0.1:8000";
+// >>>>>>> 1aea7d3 (backend server connected)
 
 // =====================================
 // 1. CREATE THE 3D SCENE
